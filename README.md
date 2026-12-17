@@ -13,27 +13,33 @@
 Desenvolvedor Full-stack com mais de 2 anos de experiência em produção, atuando end-to-end — do back-end ao mobile. Comecei a programar aos 17 anos e evoluí de estagiário a júnior, assumindo autonomia no ciclo completo de desenvolvimento.
 
 - 🏢 Atualmente: **Desenvolvedor Full-stack Júnior** na UITEC (Remoto)
-- - - 📍 Localização: Cabo de Santo Agostinho, Pernambuco — disponível para remoto em todo o Brasil
-    - - Tecnólogo em Análise e Desenvolvimento de Sistemas — UNIBRA (2021–2025)
-      - - - 🔍 Buscando vagas: Full-stack ou PHP (Júnior/Pleno), remoto, PJ ou CLT
-         
-          - - ---
+- 📍 Localização: Cabo de Santo Agostinho, Pernambuco — disponível para remoto em todo o Brasil
+- Tecnólogo em Análise e Desenvolvimento de Sistemas — UNIBRA (2021–2025)
+- 🔍 Buscando vagas: Full-stack ou PHP (Júnior/Pleno), remoto, PJ ou CLT
 
-          ## 🛠️ Stack Técnica
+---
 
-          **Back-end**
-          `PHP` `Yii2` `Laravel` `Node.js` `APIs REST`
+## 🛠️ Stack Técnica
 
-          **Front-end**
-          `TypeScript` `Next.js` `React` `Angular` `AngularJS` `Tailwind CSS` `shadcn/ui`
+**Back-end**
+`PHP` `Yii2` `Laravel` `Node.js` `Java` `Spring Boot` `Spring Security` `JPA/Hibernate` `APIs REST`
 
-          **Mobile**
-          `React Native`
+**Front-end**
+`TypeScript` `Next.js` `React` `Angular` `AngularJS` `Tailwind CSS` `shadcn/ui` `TanStack Query` `React Hook Form` `Zod`
 
-          **Banco de Dados**
-          `PostgreSQL` `SQL`
+**Mobile**
+`React Native`
 
-          **Práticas**
-          `TDD` `Clean Code` `Atomic Design` `Git` `Acessibilidade Web (WCAG)`
+**Banco de Dados**
+`PostgreSQL` `SQL` `Flyway` `Row-Level Security`
 
-          ---
+**Integrações**
+`Stripe` `WhatsApp Business Cloud API` `Webhooks`
+
+**Infra e Ferramentas**
+`Docker` `NeonDB` `Docusaurus`
+
+**Práticas**
+`TDD` `JUnit` `Clean Code` `Atomic Design` `Git` `Multi-tenancy` `RBAC` `Acessibilidade Web (WCAG)`
+
+---
